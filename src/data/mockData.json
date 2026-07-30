@@ -1,0 +1,127 @@
+{
+  "companyInfo": {
+    "name": "Sainath Auto Advisor",
+    "establishedYear": 2004,
+    "location": "Bhavnagar, Gujarat",
+    "shortAddress": "Opp ARTO Gate No. 3, Bhavnagar",
+    "fullAddress": "G 10, White House, Opp ARTO Gate No. 3, Gadhechi Vadla, Near R.T.O Road, Vijayrajnagar, Bhavnagar – 364002",
+    "email": "sainathauto541@gmail.com",
+    "phone": "+91 XXXXX XXXXX",
+    "phoneRaw": "+91XXXXXXXXXX",
+    "whatsappRaw": "91XXXXXXXXXX",
+    "businessHours": "Mon – Sat: 9:00 AM – 7:00 PM"
+  },
+  "stats": [
+    {
+      "value": "20+",
+      "label": "Years Experience"
+    },
+    {
+      "value": "5000+",
+      "label": "Clients Served"
+    },
+    {
+      "value": "100%",
+      "label": "RTO Compliance"
+    }
+  ],
+  "services": [
+    {
+      "id": "insurance",
+      "icon": "🛡️",
+      "title": "All Types of Insurance",
+      "description": "Vehicle insurance, two-wheeler, four-wheeler, commercial vehicles — all insurance types processed quickly and accurately.",
+      "tags": ["Two-Wheeler", "Four-Wheeler", "Commercial"]
+    },
+    {
+      "id": "license",
+      "icon": "📋",
+      "title": "RTO Vehicle Licence",
+      "description": "All types of driving licences — new, renewal, learner's — with complete documentation assistance and RTO coordination.",
+      "tags": ["New Licence", "Renewal", "Learner's"]
+    },
+    {
+      "id": "transfer",
+      "icon": "🔄",
+      "title": "Vehicle Name Transfer",
+      "description": "Seamless ownership transfer for all vehicle categories. We handle paperwork, RTO visits, and verification processes end-to-end.",
+      "tags": ["Ownership Transfer", "NOC"]
+    },
+    {
+      "id": "reregistration",
+      "icon": "📝",
+      "title": "Vehicle Re-Registration",
+      "description": "Expired RC? Out-of-state vehicle? We handle all re-registration formalities smoothly and in compliance with RTO rules.",
+      "tags": ["Re-Registration", "Out-of-State"]
+    },
+    {
+      "id": "rtowork",
+      "icon": "🏢",
+      "title": "All RTO Work",
+      "description": "Address changes, duplicate RC, hypothecation, NOC issuance — any RTO-related service, we've got you covered.",
+      "tags": ["Address Change", "Duplicate RC", "NOC"]
+    }
+  ],
+  "whyUsStats": [
+    {
+      "value": "20+",
+      "label": "Years of Experience",
+      "description": "Established in 2004 with deep expertise in Gujarat RTO procedures"
+    },
+    {
+      "value": "5K+",
+      "label": "Happy Clients",
+      "description": "Thousands of individuals and businesses served across Bhavnagar"
+    },
+    {
+      "value": "100%",
+      "label": "Compliance Rate",
+      "description": "All work done in full compliance with RTO and insurance regulations"
+    },
+    {
+      "value": "1",
+      "label": "Stop Solution",
+      "description": "Insurance, RTO, licence, transfer — everything under one roof"
+    }
+  ],
+  "whyUsFeatures": [
+    {
+      "icon": "⚡",
+      "title": "Fast Processing",
+      "description": "We know the quickest, most reliable route to get your documents done on time, every time."
+    },
+    {
+      "icon": "🤝",
+      "title": "Personal Guidance",
+      "description": "From first visit to final submission — you'll have a dedicated expert guiding you through each step."
+    },
+    {
+      "icon": "💰",
+      "title": "Transparent Fees",
+      "description": "Know exactly what you pay before we begin. No hidden charges. No surprises."
+    }
+  ],
+  "testimonials": [
+    {
+      "rating": 5,
+      "text": "Got my vehicle name transfer done in just 2 days! The team was incredibly helpful and explained every step clearly. Highly recommend Sainath Auto Advisor.",
+      "avatarLetter": "R",
+      "author": "Rajesh Mehta",
+      "role": "Vehicle Owner, Bhavnagar"
+    },
+    {
+      "rating": 5,
+      "text": "I was confused about re-registration for my out-of-state car. They guided me step by step and completed everything smoothly. Best RTO service in Bhavnagar!",
+      "avatarLetter": "P",
+      "author": "Priya Shah",
+      "role": "Business Owner, Bhavnagar"
+    },
+    {
+      "rating": 5,
+      "text": "Insurance renewal and licence work done in one visit. The staff is knowledgeable and the pricing is fair. I've been coming here for 8 years and will continue to do so.",
+      "avatarLetter": "K",
+      "author": "Kartik Patel",
+      "role": "Transporter, Bhavnagar"
+    }
+  ]
+}
